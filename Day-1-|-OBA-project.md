@@ -23,5 +23,6 @@ Het idee is dat als je op een onderwerp klikt je resultaten krijgt van verschill
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/97689634/158287842-a104dd3f-1916-4266-8fca-ccc381bccda6.gif)
 
 scrolling to pages: https://www.youtube.com/watch?v=y9nlfqT4s9s&t=297s
+
 horizontal scrolling: https://www.youtube.com/watch?v=3yfswsnD2sw&t=55s
 

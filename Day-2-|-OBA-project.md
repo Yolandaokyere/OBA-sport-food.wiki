@@ -8,5 +8,5 @@ De volgende onderwerpen die worden toegepast zijn:
 1. Vegan products
 2. Proteïnen
 3. Intermediate fasting
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/97689634/158561786-0bd298a0-3388-488a-9ff7-0a1b7769fd6f.gif)
 
-![image](https://user-images.githubusercontent.com/97689634/158561264-22271f07-f53e-463c-ae40-59749e158714.png)
